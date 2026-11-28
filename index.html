@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savbux.com | أقوى كوبونات الخصم والعروض الحصرية</title>
+  <meta name="description" content="وفّر أكثر مع Savbux.com — وجهتك الموثوقة لأحدث أكواد الخصم الفعالة والعروض اليومية لأشهر المتاجر في السعودية والخليج." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cairo (Arabic) & Inter (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0F172A',
+              slate: '#1E293B',
+              emerald: '#059669',
+              emeraldLight: '#10B981',
+              emeraldSoft: '#ECFDF5',
+            }
+          },
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            english: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Cairo', 'Inter', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    html[lang="en"] body {
+      font-family: 'Inter', 'Cairo', sans-serif;
+    }
+    /* Custom dashed coupon border */
+    .coupon-box {
+      background-image: linear-gradient(to right, #059669 50%, rgba(255,255,255,0) 0%);
+      background-position: bottom;
+      background-size: 10px 1px;
+      background-repeat: repeat-x;
+    }
+    /* Hide scrollbar for horizontal category pills */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-emerald-100 selection:text-emerald-900">
+
+  <!-- ===================================================================== -->
+  <!-- TOP NAVIGATION BAR -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-brand-navy/95 backdrop-blur-md text-white border-b border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo -->
+      <a href="#" onclick="resetFilters(event)" class="flex items-center gap-2.5 group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center shadow-lg shadow-emerald-950/40 group-hover:scale-105 transition-transform">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="text-xl font-extrabold tracking-tight leading-none font-english">
+            Sav<span class="text-emerald-400">bux</span><span class="text-xs font-medium text-slate-400">.com</span>
+          </span>
+          <span class="text-[11px] text-slate-400 mt-0.5" data-i18n="tagline">وفّر بذكاء مع كل طلب</span>
+        </div>
+      </a>
+
+      <!-- Right Actions: Quick Links & Language Toggle -->
+      <div class="flex items-center gap-2 sm:gap-4">
+        <button onclick="openModal('about')" class="hidden md:inline-block text-sm text-slate-300 hover:text-white transition px-2 py-1" data-i18n="navAbout">من نحن</button>
+        <button onclick="openModal('disclosure')" class="hidden md:inline-block text-sm text-slate-300 hover:text-white transition px-2 py-1" data-i18n="navDisclosure">إفصاح الشراكة</button>
+        <button onclick="openModal('contact')" class="hidden sm:inline-block text-sm text-slate-300 hover:text-white transition px-2 py-1" data-i18n="navContact">تواصل معنا</button>
+        
+        <!-- Language Switcher -->
+        <button id="langToggleBtn" onclick="toggleLanguage()" class="flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-slate-700 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition active:scale-95">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+          </svg>
+          <span id="langToggleLabel">English</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- HERO SECTION & SEARCH -->
+  <!-- ===================================================================== -->
+  <section class="bg-gradient-to-b from-brand-navy via-brand-slate to-slate-900 text-white pt-10 pb-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <!-- Subtle decorative glow -->
+    <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[500px] h-[250px] bg-emerald-500/15 blur-3xl rounded-full pointer-events-none"></div>
+
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <div class="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium mb-5">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span data-i18n="heroBadge">كوبونات محدثة ومختبرة يومياً لأشهر المتاجر</span>
+      </div>
+
+      <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-4" data-i18n="heroTitle">
+        أقوى أكواد الخصم والعروض الحصرية في مكان واحد
+      </h1>
+      <p class="text-slate-300 text-sm sm:text-base lg:text-lg max-w-2xl mx-auto mb-8 leading-relaxed" data-i18n="heroSubtitle">
+        انسخ الكود بنقرة واحدة واستمتع بتوفير فوري على مشترياتك من نون، أمازون، علي إكسبريس، آيهيرب، نمشي والمزيد.
+      </p>
+
+      <!-- Search Input Box -->
+      <div class="max-w-2xl mx-auto relative">
+        <div class="flex items-center bg-white rounded-2xl p-1.5 shadow-xl shadow-slate-950/30 border border-slate-200 focus-within:ring-2 focus-within:ring-emerald-500">
+          <div class="px-3 text-slate-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+            </svg>
+          </div>
+          <input
+            id="searchInput"
+            type="text"
+            oninput="handleSearch()"
+            data-i18n-placeholder="searchPlaceholder"
+            placeholder="ابحث باسم المتجر (مثل: نون، أمازون، iHerb) أو نوع المنتج..."
+            class="w-full py-2.5 px-2 text-slate-900 placeholder-slate-400 text-sm sm:text-base bg-transparent focus:outline-none"
+          />
+          <button id="clearSearchBtn" onclick="clearSearch()" class="hidden text-xs text-slate-400 hover:text-slate-600 px-2.5 py-1.5 rounded-lg">
+            ✕
+          </button>
+          <button onclick="handleSearch()" class="bg-brand-emerald hover:bg-emerald-700 text-white font-bold text-sm px-5 py-2.5 rounded-xl transition shrink-0" data-i18n="searchBtn">
+            بحث
+          </button>
+        </div>
+      </div>
+
+      <!-- Trust Metrics Strip -->
+      <div class="grid grid-cols-3 gap-3 sm:gap-6 max-w-xl mx-auto mt-8 pt-6 border-t border-slate-800/80 text-center">
+        <div>
+          <div class="text-lg sm:text-xl font-extrabold text-emerald-400 font-english">100%</div>
+          <div class="text-[11px] sm:text-xs text-slate-400" data-i18n="stat1">أكواد مجانية ومجربة</div>
+        </div>
+        <div>
+          <div class="text-lg sm:text-xl font-extrabold text-emerald-400 font-english">+50</div>
+          <div class="text-[11px] sm:text-xs text-slate-400" data-i18n="stat2">متجر وعلامة تجارية</div>
+        </div>
+        <div>
+          <div class="text-lg sm:text-xl font-extrabold text-emerald-400 font-english">24/7</div>
+          <div class="text-[11px] sm:text-xs text-slate-400" data-i18n="stat3">تحديث مستمر للصفقات</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT: CATEGORY FILTERS & COUPONS GRID -->
+  <!-- ===================================================================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+    
+    <!-- Category Tabs -->
+    <div class="flex items-center justify-between gap-4 mb-6">
+      <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 w-full">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+
+    <!-- Results Counter & Affiliate Micro-Notice -->
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6 text-xs sm:text-sm text-slate-500">
+      <div id="resultsCount" class="font-medium text-slate-700"></div>
+      <div class="flex items-center gap-1.5 text-slate-500">
+        <svg class="w-4 h-4 text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <span data-i18n="microDisclosure">قد نحصل على عمولة بسيطة عند الشراء عبر روابطنا دون أي تكلفة إضافية عليك.</span>
+      </div>
+    </div>
+
+    <!-- Deals Grid -->
+    <div id="dealsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+      <!-- Coupon cards rendered by JS -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden text-center py-16 px-4 bg-white rounded-2xl border border-slate-200 shadow-sm">
+      <div class="w-14 h-14 bg-slate-100 text-slate-400 rounded-2xl flex items-center justify-center mx-auto mb-4">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </div>
+      <h3 class="text-lg font-bold text-slate-800 mb-1" data-i18n="emptyTitle">لم نجد كوبونات مطابقة لبحثك</h3>
+      <p class="text-sm text-slate-500 mb-5" data-i18n="emptyDesc">جرّب البحث باسم متجر آخر أو استعرض جميع العروض المتاحة.</p>
+      <button onclick="resetFilters()" class="bg-brand-emerald hover:bg-emerald-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition" data-i18n="resetBtn">
+        عرض كل الكوبونات
+      </button>
+    </div>
+
+    <!-- How It Works Banner -->
+    <section class="mt-14 bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-sm">
+      <div class="text-center max-w-xl mx-auto mb-8">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-2" data-i18n="howTitle">كيف تستخدم كوبونات Savbux.com؟</h2>
+        <p class="text-xs sm:text-sm text-slate-500" data-i18n="howSubtitle">ثلاث خطوات بسيطة تفصلك عن توفير حقيقي في سلة مشترياتك</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center shrink-0 font-english">1</div>
+          <div>
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base mb-1" data-i18n="step1Title">اختر المتجر والصفقة</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="step1Desc">تصفح أحدث أكواد الخصم المخصصة لمتجرك المفضل وتأكد من تفاصيل العرض.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center shrink-0 font-english">2</div>
+          <div>
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base mb-1" data-i18n="step2Title">انسخ الكود بنقرة واحدة</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="step2Desc">اضغط على زر نسخ الكود وسيتم حفظه تلقائياً وتوجيهك لصفحة المتجر الرسمية.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center shrink-0 font-english">3</div>
+          <div>
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base mb-1" data-i18n="step3Title">الصق الكود عند الدفع</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="step3Desc">في صفحة إتمام الطلب بالمتجر، الصق الكود في خانة الرمز الترويجي واستمتع بالخصم.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER WITH MANDATORY COMPLIANCE & LEGAL PAGES -->
+  <!-- ===================================================================== -->
+  <footer class="bg-brand-navy text-slate-300 border-t border-slate-800 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+        
+        <!-- Brand Summary -->
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <div class="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white font-bold font-english">S</div>
+            <span class="text-xl font-extrabold text-white font-english">Sav<span class="text-emerald-400">bux</span>.com</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-4" data-i18n="footerAbout">
+            منصة Savbux.com متخصصة في تجميع ومراجعة أحدث أكواد الخصم والعروض الترويجية لمساعدة المتسوقين في السعودية والخليج والعالم على التوفير الذكي.
+          </p>
+          <a href="mailto:support@savbux.com" class="inline-flex items-center gap-2 text-xs sm:text-sm text-emerald-400 hover:text-emerald-300 font-english">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            support@savbux.com
+          </a>
+        </div>
+
+        <!-- Essential Pages Links (Required for Affiliate & Bank Approval) -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4" data-i18n="footerPagesTitle">روابط هامة وقانونية</h4>
+          <ul class="space-y-2.5 text-xs sm:text-sm">
+            <li><button onclick="openModal('about')" class="hover:text-emerald-400 transition" data-i18n="pageAbout">من نحن (About Us)</button></li>
+            <li><button onclick="openModal('contact')" class="hover:text-emerald-400 transition" data-i18n="pageContact">اتصل بنا (Contact Us)</button></li>
+            <li><button onclick="openModal('disclosure')" class="hover:text-emerald-400 transition" data-i18n="pageDisclosure">إفصاح التسويق بالعمولة (Affiliate Disclosure)</button></li>
+            <li><button onclick="openModal('privacy')" class="hover:text-emerald-400 transition" data-i18n="pagePrivacy">سياسة الخصوصية (Privacy Policy)</button></li>
+            <li><button onclick="openModal('terms')" class="hover:text-emerald-400 transition" data-i18n="pageTerms">الشروط والأحكام (Terms & Conditions)</button></li>
+          </ul>
+        </div>
+
+        <!-- Popular Categories -->
+        <div>
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4" data-i18n="footerCatsTitle">أبرز التصنيفات</h4>
+          <ul class="space-y-2.5 text-xs sm:text-sm">
+            <li><button onclick="selectCategoryFromFooter('electronics')" class="hover:text-emerald-400 transition" data-i18n="catElectronics">الإلكترونيات والجوالات</button></li>
+            <li><button onclick="selectCategoryFromFooter('fashion')" class="hover:text-emerald-400 transition" data-i18n="catFashion">الأزياء والموضة</button></li>
+            <li><button onclick="selectCategoryFromFooter('health')" class="hover:text-emerald-400 transition" data-i18n="catHealth">الصحة والجمال والعطور</button></li>
+            <li><button onclick="selectCategoryFromFooter('grocery')" class="hover:text-emerald-400 transition" data-i18n="catGrocery">المقاضي وتوصيل الطعام</button></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Affiliate Compliance Note -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p class="font-english">© <span id="yearSpan"></span> Savbux.com. All rights reserved.</p>
+        <p class="text-center sm:text-end" data-i18n="footerDisclaimer">
+          جميع العلامات التجارية والشعارات المعروضة هي ملك لأصحابها. Savbux.com منصة مستقلة للعروض والتسويق بالعمولة.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL FOR LEGAL & INFORMATIONAL PAGES -->
+  <!-- ===================================================================== -->
+  <div id="infoModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden animate-[fadeIn_0.2s_ease-out]">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+        <h3 id="modalTitle" class="text-lg sm:text-xl font-extrabold text-slate-900"></h3>
+        <button onclick="closeModal()" class="w-9 h-9 rounded-xl bg-slate-200/70 hover:bg-slate-300 text-slate-700 flex items-center justify-center transition">
+          ✕
+        </button>
+      </div>
+      <!-- Modal Body -->
+      <div id="modalBody" class="p-6 overflow-y-auto text-sm text-slate-700 leading-relaxed space-y-4">
+      </div>
+      <!-- Modal Footer -->
+      <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex justify-end">
+        <button onclick="closeModal()" class="bg-brand-navy hover:bg-slate-800 text-white text-sm font-semibold px-5 py-2 rounded-xl transition" data-i18n="closeBtn">
+          إغلاق
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TOAST NOTIFICATION (REPLACES ALERT) -->
+  <!-- ===================================================================== -->
+  <div id="toastNotification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-3 bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-emerald-500/40 text-sm font-medium max-w-[92vw]">
+    <span class="w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs shrink-0">✓</span>
+    <span id="toastMessage"></span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT DATA & LOGIC -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * =========================================================================
+     * 1. منطقة تعديل الكوبونات والروابط الخاصة بك (EASY EDIT ZONE)
+     * =========================================================================
+     * كل ما عليك فعله عند الحصول على روابط الأفلييت وأكواد الخصم من شبكات مثل
+     * (ArabyAds, DCM, Amazon Associates, Admitad) هو تعديل البيانات بالأسفل:
+     * - code: كود الخصم (اتركه فارغاً "" إذا كان العرض رابط خصم مباشر بدون كود)
+     * - affiliateUrl: ضع رابط الأفلييت الخاص بك هنا
+     */
+    const COUPONS_DATA = [
+      {
+        id: 1,
+        storeAr: "نون السعودية",
+        storeEn: "Noon KSA",
+        logoText: "noon",
+        logoBg: "bg-yellow-400 text-slate-900",
+        category: "electronics",
+        discountAr: "خصم إضافي 10%",
+        discountEn: "Extra 10% OFF",
+        titleAr: "كود خصم نون الفعال على الإلكترونيات والأزياء ومستلزمات المنزل",
+        titleEn: "Verified Noon promo code valid on electronics, fashion & home essentials",
+        code: "SAV10",
+        affiliateUrl: "https://www.noon.com/saudi-ar/",
+        verifiedAr: "تم التحقق اليوم",
+        verifiedEn: "Verified Today",
+        expiryAr: "ساري لفترة محدودة",
+        expiryEn: "Limited Time Offer",
+        featured: true
+      },
+      {
+        id: 2,
+        storeAr: "أمازون السعودية",
+        storeEn: "Amazon.sa",
+        logoText: "amazon.sa",
+        logoBg: "bg-slate-900 text-amber-400",
+        category: "electronics",
+        discountAr: "توفير حتى 40%",
+        discountEn: "Up to 40% OFF",
+        titleAr: "عروض أمازون اليومية على الجوالات والأجهزة الذكية مع شحن سريع",
+        titleEn: "Amazon.sa daily deals on smartphones, gadgets & smart home devices",
+        code: "", // عرض مباشر بدون كود
+        affiliateUrl: "https://www.amazon.sa/",
+        verifiedAr: "عرض مباشر فعال",
+        verifiedEn: "Active Direct Deal",
+        expiryAr: "تحديث يومي",
+        expiryEn: "Updated Daily",
+        featured: true
+      },
+      {
+        id: 3,
+        storeAr: "آيهيرب",
+        storeEn: "iHerb",
+        logoText: "iHerb",
+        logoBg: "bg-emerald-600 text-white",
+        category: "health",
+        discountAr: "خصم 15% - 20%",
+        discountEn: "15% - 20% OFF",
+        titleAr: "كود خصم آيهيرب على المكملات الغذائية والفيتامينات ومنتجات العناية",
+        titleEn: "iHerb discount code for supplements, vitamins & organic beauty products",
+        code: "SAVBUX20",
+        affiliateUrl: "https://sa.iherb.com/",
+        verifiedAr: "مجرب وفعال",
+        verifiedEn: "Tested & Working",
+        expiryAr: "متاح لجميع الطلبات",
+        expiryEn: "All Orders",
+        featured: true
+      },
+      {
+        id: 4,
+        storeAr: "علي إكسبريس",
+        storeEn: "AliExpress",
+        logoText: "AliExpress",
+        logoBg: "bg-red-600 text-white",
+        category: "electronics",
+        discountAr: "خصم حتى 50 ر.س",
+        discountEn: "Save up to $15",
+        titleAr: "كوبون علي إكسبريس للطلبات المختارة مع شحن مجاني إلى السعودية والخليج",
+        titleEn: "AliExpress promo code on Choice items with free shipping to KSA & GCC",
+        code: "SAVGCC",
+        affiliateUrl: "https://www.aliexpress.com/",
+        verifiedAr: "تم التحقق اليوم",
+        verifiedEn: "Verified Today",
+        expiryAr: "حتى نفاد الكمية",
+        expiryEn: "While Supplies Last",
+        featured: false
+      },
+      {
+        id: 5,
+        storeAr: "نمشي",
+        storeEn: "Namshi",
+        logoText: "NAMSHI",
+        logoBg: "bg-zinc-900 text-white",
+        category: "fashion",
+        discountAr: "خصم إضافي 15%",
+        discountEn: "Extra 15% OFF",
+        titleAr: "كود خصم نمشي على الأزياء والأحذية الرياضية وأشهر الماركات العالمية",
+        titleEn: "Namshi voucher code valid on apparel, sneakers & top fashion brands",
+        code: "SAV15",
+        affiliateUrl: "https://ar-sa.namshi.com/",
+        verifiedAr: "مجرب وفعال",
+        verifiedEn: "Tested & Working",
+        expiryAr: "ساري هذا الأسبوع",
+        expiryEn: "Valid This Week",
+        featured: false
+      },
+      {
+        id: 6,
+        storeAr: "هنقرستيشن",
+        storeEn: "HungerStation",
+        logoText: "HS",
+        logoBg: "bg-amber-500 text-slate-950",
+        category: "grocery",
+        discountAr: "توصيل مجاني + خصم",
+        discountEn: "Free Delivery + Deal",
+        titleAr: "عروض المطاعم والمقاضي السريعة مع توفير على رسوم التوصيل",
+        titleEn: "Top restaurant & quick-grocery deals with reduced delivery fees",
+        code: "SAVFOOD",
+        affiliateUrl: "https://hungerstation.com/",
+        verifiedAr: "تم التحقق اليوم",
+        verifiedEn: "Verified Today",
+        expiryAr: "متاح في المدن الرئيسية",
+        expiryEn: "Major Cities",
+        featured: false
+      }
+    ];
+
+    // =========================================================================
+    // 2. TRANSLATIONS & LEGAL PAGES CONTENT (ARABIC & ENGLISH)
+    // =========================================================================
+    const I18N = {
+      ar: {
+        tagline: "وفّر بذكاء مع كل طلب",
+        navAbout: "من نحن",
+        navDisclosure: "إفصاح الشراكة",
+        navContact: "تواصل معنا",
+        heroBadge: "كوبونات محدثة ومختبرة يومياً لأشهر المتاجر",
+        heroTitle: "أقوى أكواد الخصم والعروض الحصرية في مكان واحد",
+        heroSubtitle: "انسخ الكود بنقرة واحدة واستمتع بتوفير فوري على مشترياتك من نون، أمازون، علي إكسبريس، آيهيرب، نمشي والمزيد.",
+        searchPlaceholder: "ابحث باسم المتجر (مثل: نون، أمازون، iHerb) أو نوع المنتج...",
+        searchBtn: "بحث",
+        stat1: "أكواد مجانية ومجربة",
+        stat2: "متجر وعلامة تجارية",
+        stat3: "تحديث مستمر للصفقات",
+        microDisclosure: "قد نحصل على عمولة بسيطة عند الشراء عبر روابطنا دون أي تكلفة إضافية عليك.",
+        emptyTitle: "لم نجد كوبونات مطابقة لبحثك",
+        emptyDesc: "جرّب البحث باسم متجر آخر أو استعرض جميع العروض المتاحة.",
+        resetBtn: "عرض كل الكوبونات",
+        howTitle: "كيف تستخدم كوبونات Savbux.com؟",
+        howSubtitle: "ثلاث خطوات بسيطة تفصلك عن توفير حقيقي في سلة مشترياتك",
+        step1Title: "اختر المتجر والصفقة",
+        step1Desc: "تصفح أحدث أكواد الخصم المخصصة لمتجرك المفضل وتأكد من تفاصيل العرض.",
+        step2Title: "انسخ الكود بنقرة واحدة",
+        step2Desc: "اضغط على زر نسخ الكود وسيتم حفظه تلقائياً وتوجيهك لصفحة المتجر الرسمية.",
+        step3Title: "الصق الكود عند الدفع",
+        step3Desc: "في صفحة إتمام الطلب بالمتجر، الصق الكود في خانة الرمز الترويجي واستمتع بالخصم.",
+        footerAbout: "منصة Savbux.com متخصصة في تجميع ومراجعة أحدث أكواد الخصم والعروض الترويجية لمساعدة المتسوقين في السعودية والخليج والعالم على التوفير الذكي.",
+        footerPagesTitle: "روابط هامة وقانونية",
+        pageAbout: "من نحن (About Us)",
+        pageContact: "اتصل بنا (Contact Us)",
+        pageDisclosure: "إفصاح التسويق بالعمولة (Affiliate Disclosure)",
+        pagePrivacy: "سياسة الخصوصية (Privacy Policy)",
+        pageTerms: "الشروط والأحكام (Terms & Conditions)",
+        footerCatsTitle: "أبرز التصنيفات",
+        catAll: "جميع العروض",
+        catElectronics: "الإلكترونيات والجوالات",
+        catFashion: "الأزياء والموضة",
+        catHealth: "الصحة والجمال",
+        catGrocery: "المقاضي والتوصيل",
+        footerDisclaimer: "جميع العلامات التجارية والشعارات المعروضة هي ملك لأصحابها. Savbux.com منصة مستقلة للعروض والتسويق بالعمولة.",
+        closeBtn: "إغلاق",
+        copyBtn: "نسخ الكود",
+        copiedBtn: "تم النسخ!",
+        getDealBtn: "احصل على العرض",
+        featuredBadge: "عرض مميز",
+        showingResults: (n) => `يتم عرض ${n} من العروض والكوبونات الفعّالة`,
+        toastCopied: (code, store) => `تم نسخ الكود (${code}) بنجاح! جاري فتح متجر ${store}...`,
+        toastDeal: (store) => `جاري تحويلك إلى صفحة العرض الرسمي في ${store}...`
+      },
+      en: {
+        tagline: "Smart Savings on Every Order",
+        navAbout: "About Us",
+        navDisclosure: "Affiliate Disclosure",
+        navContact: "Contact",
+        heroBadge: "Daily Verified Promo Codes & Exclusive Deals",
+        heroTitle: "Top Discount Codes & Verified Deals in One Place",
+        heroSubtitle: "Copy active promo codes in one click and save instantly at Noon, Amazon.sa, AliExpress, iHerb, Namshi, and more.",
+        searchPlaceholder: "Search by store (e.g., Noon, Amazon, iHerb) or category...",
+        searchBtn: "Search",
+        stat1: "Free & Tested Codes",
+        stat2: "Partner Stores",
+        stat3: "Live Deal Updates",
+        microDisclosure: "We may earn a small commission when you shop through our links at zero extra cost to you.",
+        emptyTitle: "No matching coupons found",
+        emptyDesc: "Try searching for another store name or browse all available deals.",
+        resetBtn: "Show All Coupons",
+        howTitle: "How to Use Savbux.com Coupons?",
+        howSubtitle: "Three simple steps to save money on your online shopping",
+        step1Title: "Pick a Store & Deal",
+        step1Desc: "Browse the latest verified promo codes for your favorite online store.",
+        step2Title: "Copy Code in One Click",
+        step2Desc: "Click the copy button to save the code automatically and visit the official store.",
+        step3Title: "Apply at Checkout",
+        step3Desc: "Paste the promo code in the discount box during checkout to enjoy instant savings.",
+        footerAbout: "Savbux.com is a dedicated deals and coupon discovery platform helping online shoppers across Saudi Arabia, the GCC, and globally save money effortlessly.",
+        footerPagesTitle: "Important & Legal Pages",
+        pageAbout: "About Us",
+        pageContact: "Contact Us",
+        pageDisclosure: "Affiliate Disclosure",
+        pagePrivacy: "Privacy Policy",
+        pageTerms: "Terms & Conditions",
+        footerCatsTitle: "Top Categories",
+        catAll: "All Deals",
+        catElectronics: "Electronics & Tech",
+        catFashion: "Fashion & Apparel",
+        catHealth: "Health & Beauty",
+        catGrocery: "Grocery & Delivery",
+        footerDisclaimer: "All trademarks and logos belong to their respective owners. Savbux.com is an independent affiliate deals platform.",
+        closeBtn: "Close",
+        copyBtn: "Copy Code",
+        copiedBtn: "Copied!",
+        getDealBtn: "Activate Deal",
+        featuredBadge: "Featured",
+        showingResults: (n) => `Showing ${n} active deals & verified coupons`,
+        toastCopied: (code, store) => `Code (${code}) copied! Redirecting to ${store}...`,
+        toastDeal: (store) => `Redirecting to official offer at ${store}...`
+      }
+    };
+
+    const LEGAL_PAGES = {
+      about: {
+        arTitle: "من نحن — Savbux.com",
+        enTitle: "About Us — Savbux.com",
+        arBody: `
+          <p><strong>Savbux.com</strong> هي منصة رقمية مستقلة متخصصة في تجميع ومراجعة أحدث كوبونات الخصم، الأكواد الترويجية، والصفقات اليومية لأشهر المتاجر الإلكترونية في المملكة العربية السعودية ومنطقة الخليج والعالم.</p>
+          <p>هدفنا هو توفير وقت وجهد المتسوقين عبر تقديم أكواد مجربة وفعالة في واجهة سريعة ومجانية بالكامل، دون الحاجة للتسجيل أو دفع أي رسوم.</p>
+          <p>يعمل فريقنا على تحديث العروض بشكل مستمر واستبعاد الأكواد المنتهية لضمان أفضل تجربة توفير ممكنة لكل زائر.</p>
+        `,
+        enBody: `
+          <p><strong>Savbux.com</strong> is an independent digital deal-discovery and coupon comparison platform serving online shoppers across Saudi Arabia, the GCC, and international markets.</p>
+          <p>Our mission is to help consumers save time and money by curating verified promo codes, seasonal discounts, and direct shopping offers in a clean, fast, and 100% free interface.</p>
+          <p>We regularly test and update listed offers to remove expired codes and maintain high reliability for both shoppers and partner merchants.</p>
+        `
+      },
+      contact: {
+        arTitle: "اتصل بنا — Contact Us",
+        enTitle: "Contact Us — Savbux.com",
+        arBody: `
+          <p>يسعدنا تواصلكم معنا سواء للاستفسار عن كوبون معين، الإبلاغ عن كود غير فعال، أو لطلبات الشراكة الإعلانية وإضافة متجركم إلى منصة <strong>Savbux.com</strong>.</p>
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-slate-800 space-y-2">
+            <p><strong>البريد الإلكتروني الرسمي للدعم والشراكات:</strong></p>
+            <p class="font-english text-emerald-700 font-bold text-base">support@savbux.com</p>
+            <p class="text-xs text-slate-500">نلتزم بالرد على جميع الرسائل خلال 24 إلى 48 ساعة عمل.</p>
+          </div>
+        `,
+        enBody: `
+          <p>We welcome inquiries from shoppers, affiliate networks, and e-commerce merchants looking to feature verified offers on <strong>Savbux.com</strong>.</p>
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-slate-800 space-y-2">
+            <p><strong>Official Support & Partnership Email:</strong></p>
+            <p class="font-english text-emerald-700 font-bold text-base">support@savbux.com</p>
+            <p class="text-xs text-slate-500">Our team responds to all inquiries within 24–48 business hours.</p>
+          </div>
+        `
+      },
+      disclosure: {
+        arTitle: "إفصاح التسويق بالعمولة — Affiliate Disclosure",
+        enTitle: "Affiliate Disclosure — Savbux.com",
+        arBody: `
+          <p>انطلاقاً من التزامنا بالشفافية الكاملة مع زوارنا وشركائنا، نوضح أن موقع <strong>Savbux.com</strong> يشارك في عدد من برامج وشبكات التسويق بالعمولة (Affiliate Marketing Programs).</p>
+          <p>عندما تقوم بالنقر على أحد الروابط أو استخدام أحد أكواد الخصم المعروضة في موقعنا وإتمام عملية شراء من المتجر المعني، قد نحصل على عمولة إحالة بسيطة من المتجر أو شبكة التسويق بالعمولة.</p>
+          <p><strong>ملاحظة هامة:</strong> استخدامك لروابطنا وأكوادنا لا يترتب عليه أي تكلفة إضافية عليك إطلاقاً، بل غالباً ما يمنحك خصماً إضافياً أو سعراً تفضيلياً مقارنة بالشراء المباشر.</p>
+        `,
+        enBody: `
+          <p>In compliance with FTC guidelines and international affiliate network standards, <strong>Savbux.com</strong> discloses that it participates in various affiliate marketing programs.</p>
+          <p>When you click on merchant links or use promo codes listed on Savbux.com and complete a qualifying purchase, we may earn an affiliate commission from the retailer or affiliate network.</p>
+          <p><strong>Zero Extra Cost to Users:</strong> Purchasing through our links never increases the price you pay; in most cases, our promo codes provide additional savings at checkout.</p>
+        `
+      },
+      privacy: {
+        arTitle: "سياسة الخصوصية — Privacy Policy",
+        enTitle: "Privacy Policy — Savbux.com",
+        arBody: `
+          <p>تحترم إدارة <strong>Savbux.com</strong> خصوصية جميع الزوار. لا يطلب موقعنا إنشاء حساب أو إدخال بيانات مالية أو شخصية لتصفح الكوبونات واستخدامها.</p>
+          <p><strong>ملفات تعريف الارتباط (Cookies) والتتبع:</strong> عند النقر على رابط متجر شريك، قد يستخدم المتجر أو شبكة التسويق بالعمولة ملفات تعريف الارتباط لتسجيل الإحالة واحتساب العمولة بشكل صحيح وفق سياسات الخصوصية الخاصة بتلك المتاجر.</p>
+          <p><strong>التحليلات:</strong> قد نستخدم أدوات إحصائية مجهولة الهوية لفهم أداء الصفحات وتحسين سرعة وتجربة التصفح. لأي استفسارات تتعلق بالخصوصية، يرجى مراسلتنا عبر <span class="font-english font-semibold">support@savbux.com</span>.</p>
+        `,
+        enBody: `
+          <p><strong>Savbux.com</strong> respects visitor privacy. We do not require user registration, payment details, or sensitive personal data to browse or copy discount codes.</p>
+          <p><strong>Cookies & Affiliate Tracking:</strong> When you click an outbound deal link, the destination merchant or affiliate network may place tracking cookies in your browser solely to attribute the referral accurately in accordance with their privacy policies.</p>
+          <p><strong>Analytics & Contact:</strong> We may collect anonymized traffic analytics to improve site performance. For any privacy-related requests, contact <span class="font-english font-semibold">support@savbux.com</span>.</p>
+        `
+      },
+      terms: {
+        arTitle: "الشروط والأحكام — Terms & Conditions",
+        enTitle: "Terms & Conditions — Savbux.com",
+        arBody: `
+          <p>باستخدامك لموقع <strong>Savbux.com</strong>، فإنك توافق على الشروط التالية:</p>
+          <ul class="list-disc ps-5 space-y-2">
+            <li>يعمل الموقع كدليل معلوماتي لتجميع العروض والكوبونات، ولا يقوم ببيع المنتجات مباشرة أو تحصيل أي مدفوعات من المستخدمين.</li>
+            <li>تخضع جميع عمليات الشراء والشحن والاسترجاع لشروط وأحكام المتجر الإلكتروني الذي تتم فيه عملية الشراء.</li>
+            <li>نبذل قصارى جهدنا للتحقق من صلاحية الكوبونات، إلا أن المتاجر تحتفظ بحق تعديل أو إيقاف أي عرض ترويجي في أي وقت دون إشعار مسبق.</li>
+          </ul>
+        `,
+        enBody: `
+          <p>By accessing and using <strong>Savbux.com</strong>, you agree to the following terms:</p>
+          <ul class="list-disc ps-5 space-y-2">
+            <li>Savbux.com operates solely as an informational coupon and deal aggregator and does not directly sell goods or process customer payments.</li>
+            <li>All purchases, shipping, warranties, and returns are governed exclusively by the terms of the respective third-party merchant.</li>
+            <li>While we strive to keep all promo codes accurate and active, merchants reserve the right to modify or expire promotions at any time without prior notice.</li>
+          </ul>
+        `
+      }
+    };
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT & RENDER FUNCTIONS
+    // =========================================================================
+    let currentLang = 'ar';
+    let currentCategory = 'all';
+    let searchQuery = '';
+
+    const CATEGORIES = [
+      { id: 'all', key: 'catAll' },
+      { id: 'electronics', key: 'catElectronics' },
+      { id: 'fashion', key: 'catFashion' },
+      { id: 'health', key: 'catHealth' },
+      { id: 'grocery', key: 'catGrocery' }
+    ];
+
+    function init() {
+      document.getElementById('yearSpan').textContent = new Date().getFullYear();
+      applyLanguage();
+      renderCategories();
+      renderDeals();
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      applyLanguage();
+      renderCategories();
+      renderDeals();
+    }
+
+    function applyLanguage() {
+      const htmlEl = document.getElementById('htmlRoot');
+      htmlEl.setAttribute('lang', currentLang);
+      htmlEl.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      document.getElementById('langToggleLabel').textContent = currentLang === 'ar' ? 'English' : 'العربية';
+
+      const dict = I18N[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key]) el.setAttribute('placeholder', dict[key]);
+      });
+    }
+
+    function renderCategories() {
+      const container = document.getElementById('categoryTabs');
+      const dict = I18N[currentLang];
+      container.innerHTML = CATEGORIES.map(cat => {
+        const isActive = currentCategory === cat.id;
+        return `
+          <button
+            onclick="selectCategory('${cat.id}')"
+            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all shrink-0 ${
+              isActive
+                ? 'bg-brand-navy text-white shadow-md shadow-slate-900/15'
+                : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200'
+            }"
+          >
+            ${dict[cat.key]}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCategory(catId) {
+      currentCategory = catId;
+      renderCategories();
+      renderDeals();
+    }
+
+    function selectCategoryFromFooter(catId) {
+      selectCategory(catId);
+      window.scrollTo({ top: 320, behavior: 'smooth' });
+    }
+
+    function handleSearch() {
+      const input = document.getElementById('searchInput');
+      searchQuery = input.value.trim().toLowerCase();
+      const clearBtn = document.getElementById('clearSearchBtn');
+      if (searchQuery.length > 0) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+      renderDeals();
+    }
+
+    function clearSearch() {
+      document.getElementById('searchInput').value = '';
+      searchQuery = '';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      renderDeals();
+    }
+
+    function resetFilters(e) {
+      if (e) e.preventDefault();
+      currentCategory = 'all';
+      clearSearch();
+      renderCategories();
+      renderDeals();
+    }
+
+    function renderDeals() {
+      const grid = document.getElementById('dealsGrid');
+      const emptyState = document.getElementById('emptyState');
+      const resultsCount = document.getElementById('resultsCount');
+      const dict = I18N[currentLang];
+
+      const filtered = COUPONS_DATA.filter(item => {
+        const matchesCat = currentCategory === 'all' || item.category === currentCategory;
+        const searchableText = `${item.storeAr} ${item.storeEn} ${item.titleAr} ${item.titleEn} ${item.code}`.toLowerCase();
+        const matchesSearch = !searchQuery || searchableText.includes(searchQuery);
+        return matchesCat && matchesSearch;
+      });
+
+      resultsCount.textContent = dict.showingResults(filtered.length);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+
+      grid.innerHTML = filtered.map(item => {
+        const storeName = currentLang === 'ar' ? item.storeAr : item.storeEn;
+        const discountLabel = currentLang === 'ar' ? item.discountAr : item.discountEn;
+        const title = currentLang === 'ar' ? item.titleAr : item.titleEn;
+        const verified = currentLang === 'ar' ? item.verifiedAr : item.verifiedEn;
+        const expiry = currentLang === 'ar' ? item.expiryAr : item.expiryEn;
+        const hasCode = item.code && item.code.trim().length > 0;
+
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-lg hover:border-emerald-300 transition-all duration-200 flex flex-col justify-between p-5 relative group">
+            
+            ${item.featured ? `
+              <span class="absolute top-4 ${currentLang === 'ar' ? 'left-4' : 'right-4'} bg-amber-50 text-amber-700 border border-amber-200 text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+                ★ ${dict.featuredBadge}
+              </span>
+            ` : ''}
+
+            <div>
+              <!-- Store Header -->
+              <div class="flex items-center gap-3.5 mb-4">
+                <div class="w-14 h-14 rounded-2xl ${item.logoBg} flex items-center justify-center font-extrabold text-xs sm:text-sm font-english shadow-sm shrink-0 px-1 text-center leading-tight">
+                  ${item.logoText}
+                </div>
+                <div>
+                  <span class="inline-block bg-emerald-50 text-emerald-700 font-extrabold text-xs px-2.5 py-1 rounded-lg mb-1">
+                    ${discountLabel}
+                  </span>
+                  <h3 class="font-bold text-slate-900 text-base">${storeName}</h3>
+                </div>
+              </div>
+
+              <!-- Offer Description -->
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5">
+                ${title}
+              </p>
+            </div>
+
+            <!-- Bottom Action Area -->
+            <div>
+              <!-- Meta Status -->
+              <div class="flex items-center justify-between text-[11px] text-slate-400 pb-3 mb-3 coupon-box">
+                <span class="flex items-center gap-1 text-emerald-600 font-semibold">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  ${verified}
+                </span>
+                <span>${expiry}</span>
+              </div>
+
+              ${hasCode ? `
+                <!-- Coupon Code Box + Copy Action -->
+                <div class="flex items-center gap-2">
+                  <div class="flex-1 bg-slate-50 border border-dashed border-emerald-500 rounded-xl px-3 py-2.5 text-center font-english font-extrabold text-sm tracking-wider text-slate-900 select-all">
+                    ${item.code}
+                  </div>
+                  <button
+                    id="copy-btn-${item.id}"
+                    onclick="activateCoupon(${item.id})"
+                    class="bg-brand-emerald hover:bg-emerald-700 active:scale-95 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition shrink-0 shadow-sm shadow-emerald-600/20"
+                  >
+                    ${dict.copyBtn}
+                  </button>
+                </div>
+              ` : `
+                <!-- Direct Deal Button (No Code Required) -->
+                <button
+                  onclick="activateCoupon(${item.id})"
+                  class="w-full bg-brand-navy hover:bg-slate-800 active:scale-95 text-white font-bold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2"
+                >
+                  <span>${dict.getDealBtn}</span>
+                  <svg class="w-4 h-4 ${currentLang === 'ar' ? 'rotate-180' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </button>
+              `}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 4. COPY CODE & REDIRECT LOGIC (IFRAME-SAFE CLIPBOARD)
+    // =========================================================================
+    function copyTextFallback(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        console.error('Copy fallback failed', err);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function activateCoupon(id) {
+      const item = COUPONS_DATA.find(c => c.id === id);
+      if (!item) return;
+
+      const dict = I18N[currentLang];
+      const storeName = currentLang === 'ar' ? item.storeAr : item.storeEn;
+
+      if (item.code && item.code.trim().length > 0) {
+        copyTextFallback(item.code.trim());
+        
+        const btn = document.getElementById(`copy-btn-${item.id}`);
+        if (btn) {
+          btn.textContent = dict.copiedBtn;
+          btn.classList.remove('bg-brand-emerald', 'hover:bg-emerald-700');
+          btn.classList.add('bg-slate-900');
+          setTimeout(() => {
+            btn.textContent = dict.copyBtn;
+            btn.classList.add('bg-brand-emerald', 'hover:bg-emerald-700');
+            btn.classList.remove('bg-slate-900');
+          }, 2500);
+        }
+
+        showToast(dict.toastCopied(item.code, storeName));
+      } else {
+        showToast(dict.toastDeal(storeName));
+      }
+
+      // Open store affiliate link in new tab after brief visual feedback
+      setTimeout(() => {
+        window.open(item.affiliateUrl, '_blank', 'noopener,noreferrer');
+      }, 650);
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toastNotification');
+      const toastMsg = document.getElementById('toastMessage');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3500);
+    }
+
+    // =========================================================================
+    // 5. MODAL LOGIC FOR LEGAL & COMPLIANCE PAGES
+    // =========================================================================
+    function openModal(pageKey) {
+      const page = LEGAL_PAGES[pageKey];
+      if (!page) return;
+
+      document.getElementById('modalTitle').textContent = currentLang === 'ar' ? page.arTitle : page.enTitle;
+      document.getElementById('modalBody').innerHTML = currentLang === 'ar' ? page.arBody : page.enBody;
+
+      const modal = document.getElementById('infoModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('infoModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Close modal when clicking outside dialog
+    document.getElementById('infoModal').addEventListener('click', function(e) {
+      if (e.target === this) closeModal();
+    });
+
+    // Initialize on load
+    window.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
